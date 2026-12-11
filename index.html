@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ideal You | Forge your Ideal You</title>
+<meta name="description" content="Meet the you who already did it. Join the Ideal You waitlist. Launching January 2027 on iPhone and Android.">
+<meta property="og:title" content="Ideal You | Meet the you who already did it">
+<meta property="og:description" content="The version of you who already made it builds your plan, cheers you through every workout, and rewards you with a scene of the life you are working for.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#111213">
+<script defer src="/_vercel/insights/script.js"></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='6' fill='%23111213'/%3E%3Cpath d='M14 4c3 4 6.5 6 6.5 11.5a6.5 6.5 0 0 1-13 0c0-3 1.4-4.8 2.8-6.2 0 2.8 1.4 4.2 2.8 4.7 0-3.8 0-6.6.9-10z' fill='none' stroke='%23FF7A2F' stroke-width='2.2' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#111213;color:#F4F1EC;font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.55}
+  a{color:#FF8A45}a:hover{color:#FFB07F}
+  .wrap{max-width:1200px;margin:0 auto;padding-left:32px;padding-right:32px}
+  .display{font-family:'Space Grotesk',sans-serif;letter-spacing:-0.02em}
+  header{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-top:24px;padding-bottom:24px}
+  .logo{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px}
+  .pill-link{color:#F4F1EC;text-decoration:none;border:1px solid #3A3B3F;border-radius:999px;padding:10px 18px;font-weight:500;font-size:15px}
+  .pill-link:hover{color:#FFFFFF;border-color:#6A6B70}
+  .hero{display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start;padding-top:56px;padding-bottom:80px}
+  .hero-copy{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:24px}
+  .eyebrow{margin:0;color:#FF8A45;font-weight:600;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+  h1{margin:0;font-weight:700;font-size:clamp(44px,6vw,76px);line-height:1.02;letter-spacing:-0.03em}
+  .lead{margin:0;font-size:20px;color:#C9C5BE;max-width:560px}
+  .card{margin-top:8px;background:#1B1C1F;border:1px solid #2C2D31;border-radius:20px;padding:24px;max-width:460px;display:flex;flex-direction:column;gap:14px}
+  .badge{font-size:12px;font-weight:600;color:#111213;background:#FF7A2F;border-radius:999px;padding:4px 10px}
+  .scene{height:150px;border-radius:14px;background:radial-gradient(circle at 70% 30%,#3a2a20,#1f2023 70%);border:1px solid #2C2D31;display:flex;align-items:flex-end;padding:14px;color:#C9C5BE;font-size:14px}
+  .chip{font-size:14px;border:1px solid #3A3B3F;border-radius:999px;padding:6px 14px}
+  .form-card{flex:1 1 380px;min-width:0;max-width:460px;background:#F4F1EC;color:#141414;border-radius:24px;padding:32px}
+  .form-card h2{margin:0;font-size:28px;line-height:1.15}
+  .field{display:flex;flex-direction:column;gap:6px}
+  label{font-size:14px;font-weight:600}
+  input[type=text],input[type=email]{height:48px;border:1px solid #C9C4BB;border-radius:12px;padding:0 14px;font-size:16px;font-family:inherit;background:#FFFFFF;color:#141414}
+  input[type=text]:focus,input[type=email]:focus{outline:2px solid #E2621B;outline-offset:1px;border-color:#E2621B}
+  input::placeholder{color:#7E7B76}
+  .check{display:flex;gap:12px;align-items:flex-start;font-size:15px;font-weight:400;cursor:pointer;min-height:44px}
+  .check input{width:22px;height:22px;margin:2px 0 0;accent-color:#E2621B;flex:none}
+  .btn{height:54px;border:0;border-radius:14px;background:#C2501A;color:#FFFFFF;font-size:17px;font-weight:600;font-family:inherit;cursor:pointer}
+  .btn:hover{background:#A8441A}.btn:disabled{opacity:.6;cursor:wait}
+  .fine{margin:0;font-size:13px;color:#5E5B56}
+  .fine a{color:#9A3D12}
+  .error{margin:0;color:#B3261E;font-size:14px;font-weight:500}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  section.band{border-top:1px solid #232428;padding-top:80px;padding-bottom:80px}
+  h2.section{margin:0;font-size:clamp(32px,4vw,44px);line-height:1.1}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:40px}
+  .steps h3,.features h3{margin:0;font-size:20px;font-weight:600}
+  .steps p,.features p{margin:0;color:#B7B3AC}
+  .num{font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:700;color:#FF8A45}
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:32px}
+  .feature{background:#1B1C1F;border:1px solid #2C2D31;border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:8px}
+  .feature h3{font-size:18px}.feature p{font-size:15px}
+  .cta{background:#FF7A2F;color:#141414;border-radius:28px;padding:48px 40px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+  .cta a{background:#141414;color:#F4F1EC;text-decoration:none;border-radius:14px;padding:16px 28px;font-weight:600;font-size:17px}
+  footer{border-top:1px solid #232428;padding-top:32px;padding-bottom:32px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;color:#A9A6A0;font-size:14px}
+  footer a{color:#A9A6A0}
+  .pair{margin:8px 0 0;max-width:520px}
+  .pair-row{display:flex;align-items:center;gap:16px}
+  .pair-item{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:10px;align-items:center}
+  .pair-frame{width:100%;aspect-ratio:10/17;border-radius:20px;overflow:hidden;background:#1B1C1F;border:1px solid #2C2D31}
+  .pair-frame-ideal{border-color:#FF7A2F;box-shadow:0 0 0 1px #FF7A2F}
+  .pair-frame img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block;transition:opacity .35s ease}
+  .pair-frame img.fading{opacity:0}
+  .goal-toggle{display:inline-flex;gap:4px;padding:4px;border:1px solid #2C2D31;border-radius:999px;background:#1B1C1F;margin-bottom:16px}
+  .goal-btn{min-height:40px;padding:0 20px;border:0;border-radius:999px;background:transparent;color:#C9C5BE;font-family:inherit;font-size:15px;font-weight:500;cursor:pointer}
+  .goal-btn[aria-pressed="true"]{background:#FF7A2F;color:#141414;font-weight:600}
+  .pair-nav{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:14px}
+  .nav-btn{width:44px;height:44px;border-radius:999px;border:1px solid #3A3B3F;background:transparent;color:#F4F1EC;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+  .nav-btn:hover{border-color:#6A6B70}
+  .dots{display:flex;gap:4px}
+  .dot{width:24px;height:24px;border:0;background:transparent;padding:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+  .dot::before{content:"";width:8px;height:8px;border-radius:999px;background:#45464B}
+  .dot[aria-current="true"]::before{background:#FF7A2F;width:20px}
+  @media (prefers-reduced-motion:reduce){.pair-frame img{transition:none}}
+  .pair-label{font-weight:600;font-size:15px}
+  .pair-arrow{flex:none}
+  .pair figcaption{margin-top:12px;font-size:13px;color:#A9A6A0}
+  .meet{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start}
+  .meet-intro{flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:16px}
+  .meet-box{flex:999 1 520px;min-width:0;background:#1B1C1F;border:1px solid #2C2D31;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:24px}
+  .meet-label{margin:0 0 12px;font-weight:600;font-size:17px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .pick{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #3A3B3F;background:transparent;color:#F4F1EC;font-family:inherit;font-size:15px;cursor:pointer}
+  .pick:hover{border-color:#6A6B70}
+  .pick[aria-pressed="true"]{background:#FF7A2F;border-color:#FF7A2F;color:#141414;font-weight:600}
+  .dark-input{height:48px;border:1px solid #3A3B3F;border-radius:12px;padding:0 14px;font-size:16px;font-family:inherit;background:#111213;color:#F4F1EC}
+  .reveal{border-top:1px solid #2C2D31;padding-top:24px;display:flex;flex-direction:column;gap:16px;animation:rise .6s ease both}
+  .reveal-from{margin:0;color:#FF8A45;font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+  .reveal-msg{margin:0;font-family:'Space Grotesk',sans-serif;font-size:clamp(22px,2.6vw,30px);line-height:1.3;letter-spacing:-0.01em}
+  .btn-link{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;color:#FFFFFF;padding:0 28px;align-self:flex-start}
+  .btn-link:hover{color:#FFFFFF}
+  .btn-dark{background:transparent;border:1px solid #3A3B3F;color:#F4F1EC;padding:0 22px}
+  .btn-dark:hover{background:#26272B}
+  @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.reveal{animation:none}}
+  .perks{list-style:none;margin:0;padding:14px 16px;background:#FFFFFF;border:1px solid #E2DDD4;border-radius:14px;display:flex;flex-direction:column;gap:10px;font-size:15px}
+  .perks li{display:flex;gap:10px;align-items:flex-start}
+  .perks svg{flex:none;margin-top:2px}
+  .share-box{background:#FFFFFF;border:1px solid #E2DDD4;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px}
+  .btn-ghost{background:transparent;color:#141414;border:1px solid #C9C4BB;height:48px;font-size:15px}
+  .btn-ghost:hover{background:#EFEAE1}
+  .source{font-size:13px;color:#FF8A45;margin-top:4px}
+  .faq{margin-top:32px;display:flex;flex-direction:column;border-top:1px solid #2C2D31}
+  .faq details{border-bottom:1px solid #2C2D31}
+  .faq summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-size:18px;font-weight:600;position:relative}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:24px;color:#FF8A45;font-weight:400}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{margin:0 0 20px;color:#B7B3AC;max-width:720px}
+  .lock{display:flex;gap:20px;align-items:flex-start;background:#1B1C1F;border:1px solid #FF7A2F;border-radius:22px;padding:28px}
+  .lock svg{flex:none}
+  [hidden]{display:none!important}
+  @media (max-width:520px){.wrap{padding-left:20px;padding-right:20px}.form-card{padding:24px}.cta{padding:32px 24px}}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="logo">
+    <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="#FF7A2F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3c3 4 7 6 7 12a7 7 0 0 1-14 0c0-3 1.5-5 3-6.5 0 3 1.5 4.5 3 5 0-4 0-7 1-10.5z"/></svg>
+    <span>Ideal You</span>
+  </div>
+  <a class="pill-link" href="#join">Join the waitlist</a>
+</header>
+
+<main>
+<section class="wrap hero">
+  <div class="hero-copy">
+    <p class="eyebrow">The workout app that shows you who you're becoming</p>
+    <h1 class="display">Meet the you who already did it.</h1>
+    <p class="lead">See the fitter, stronger you who already made it. That version of you builds your workouts, cheers you through every rep, and rewards you for showing up.</p>
+    <figure class="pair" id="pair">
+      <div class="goal-toggle" role="group" aria-label="Choose a goal" id="goal-toggle"></div>
+      <div class="pair-row">
+        <div class="pair-item">
+          <div class="pair-frame"><img id="pair-before" alt=""></div>
+          <span class="pair-label">Today</span>
+        </div>
+        <svg class="pair-arrow" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FF7A2F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        <div class="pair-item">
+          <div class="pair-frame pair-frame-ideal"><img id="pair-after" alt=""></div>
+          <span class="pair-label" style="color:#FF8A45">Ideal You: <span id="pair-goal-name">Fit</span></span>
+        </div>
+      </div>
+      <div class="pair-nav">
+        <button type="button" class="nav-btn" id="pair-prev" aria-label="Previous example"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <div class="dots" id="pair-dots"></div>
+        <button type="button" class="nav-btn" id="pair-next" aria-label="Next example"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+      <figcaption>AI-generated examples, not real users. Your Ideal You is built from your own photo and goals.</figcaption>
+    </figure>
+  </div>
+
+  <div id="join" class="form-card">
+    <form id="waitlist-form" novalidate style="display:flex;flex-direction:column;gap:18px">
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <h2 class="display">Become a founding member</h2>
+        <p id="member-count" hidden style="margin:0;font-size:15px;font-weight:600;color:#9A3D12"></p>
+        <p style="margin:0;color:#4A4844;font-size:15px">Launching January 2027 on iPhone and Android.</p>
+      </div>
+      <ul class="perks">
+        <li><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#C2501A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>Premium at today's Standard price, locked in,</strong> even as new features arrive</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#C2501A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>First access</strong> to the app, days before the public</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#C2501A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>A founding member badge</strong> on your profile, for good</span></li>
+      </ul>
+      <div class="field">
+        <label for="wl-first">First name</label>
+        <input id="wl-first" name="first_name" type="text" autocomplete="given-name" maxlength="80" required>
+      </div>
+      <div class="field">
+        <label for="wl-email">Email</label>
+        <input id="wl-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+      </div>
+      <div class="field">
+        <label for="wl-goal">Your biggest goal or adventure for 2027 <span style="font-weight:400;color:#5E5B56">(optional)</span></label>
+        <input id="wl-goal" name="goal" type="text" maxlength="280" placeholder="Beach trip in June, my wedding, get stronger">
+      </div>
+      <div class="hp" aria-hidden="true">
+        <label for="wl-website">Leave this empty</label>
+        <input id="wl-website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <label class="check" for="wl-beta">
+        <input id="wl-beta" name="beta" type="checkbox">
+        <span>Join the December beta group and help forge Ideal You before launch</span>
+      </label>
+      <p id="wl-error" class="error" role="alert" hidden></p>
+      <button id="wl-submit" class="btn" type="submit">Join the waitlist</button>
+      <p class="fine">By joining, you agree to get emails from Ideal You about the launch and beta. Unsubscribe anytime. <a href="/privacy.html">Privacy</a></p>
+    </form>
+
+    <div id="wl-done" hidden style="display:flex;flex-direction:column;gap:16px;padding:4px 0" tabindex="-1">
+      <h2 class="display" style="font-size:30px">You're in, <span id="wl-name"></span>.</h2>
+      <p id="wl-position" style="margin:0;font-size:18px;font-weight:600"></p>
+      <p style="margin:0;color:#4A4844;font-size:16px">You're a founding member. Check your inbox, and we'll let you in before the public in January.</p>
+      <p id="wl-beta-note" hidden style="margin:0;font-size:16px;font-weight:500">Beta spots are limited. Watch your inbox in December.</p>
+      <div class="share-box">
+        <p style="margin:0;font-weight:600">Move up the list</p>
+        <p style="margin:0;color:#4A4844;font-size:15px">Every friend who joins with your link moves you up. The top of the list gets in first.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <label for="wl-share-link" class="hp">Your share link</label>
+          <input id="wl-share-link" type="text" readonly style="flex:1 1 200px;min-width:0;height:48px;border:1px solid #C9C4BB;border-radius:12px;padding:0 12px;font-size:15px;font-family:inherit;background:#FFFFFF;color:#141414">
+          <button id="wl-copy" type="button" class="btn" style="height:48px;padding:0 18px;font-size:15px">Copy link</button>
+        </div>
+        <button id="wl-share" type="button" class="btn btn-ghost" hidden>Share with friends</button>
+        <p id="wl-copied" role="status" style="margin:0;font-size:14px;color:#2E6B33;min-height:20px"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="meet">
+  <div class="wrap meet">
+    <div class="meet-intro">
+      <p class="eyebrow">Try it now</p>
+      <h2 class="section display">Meet your Ideal You</h2>
+      <p class="lead" style="font-size:18px">Tell us what you're training for. Your Ideal You has something to say.</p>
+    </div>
+    <div class="meet-box">
+      <div class="meet-q">
+        <p class="meet-label" id="q-goal">What are you training for?</p>
+        <div class="chips" role="group" aria-labelledby="q-goal" data-group="goal">
+          <button type="button" class="pick" data-value="beach" aria-pressed="false">A beach trip</button>
+          <button type="button" class="pick" data-value="wedding" aria-pressed="false">A wedding</button>
+          <button type="button" class="pick" data-value="stronger" aria-pressed="false">Getting stronger</button>
+          <button type="button" class="pick" data-value="race" aria-pressed="false">Race day</button>
+          <button type="button" class="pick" data-value="custom" aria-pressed="false">Something else</button>
+        </div>
+        <div id="custom-wrap" hidden class="field" style="margin-top:12px">
+          <label for="custom-goal" style="color:#F4F1EC">Your goal</label>
+          <input id="custom-goal" type="text" maxlength="80" placeholder="Hiking Kilimanjaro, my first pull-up" class="dark-input">
+        </div>
+      </div>
+      <div class="meet-q">
+        <p class="meet-label" id="q-when">When?</p>
+        <div class="chips" role="group" aria-labelledby="q-when" data-group="when">
+          <button type="button" class="pick" data-value="spring" aria-pressed="false">This spring</button>
+          <button type="button" class="pick" data-value="summer" aria-pressed="false">This summer</button>
+          <button type="button" class="pick" data-value="fall" aria-pressed="false">This fall</button>
+          <button type="button" class="pick" data-value="year" aria-pressed="false">A year from now</button>
+          <button type="button" class="pick" data-value="custom" aria-pressed="false">Something else</button>
+        </div>
+        <div id="custom-when-wrap" hidden class="field" style="margin-top:12px">
+          <label for="custom-when" style="color:#F4F1EC">When is it?</label>
+          <input id="custom-when" type="text" maxlength="40" placeholder="June, my birthday, New Year's Eve" class="dark-input">
+        </div>
+      </div>
+      <p id="meet-error" class="error" style="color:#FF9C8F" role="alert" hidden></p>
+      <button id="meet-go" type="button" class="btn">Meet your Ideal You</button>
+      <div id="meet-reveal" class="reveal" hidden tabindex="-1">
+        <p class="reveal-from">A message from your Ideal You</p>
+        <p id="meet-message" class="reveal-msg"></p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a href="#join" id="meet-save" class="btn btn-link">Save my spot</a>
+          <button type="button" id="card-share" class="btn btn-dark">Save and share my message</button>
+        </div>
+        <p id="card-status" role="status" style="margin:0;font-size:14px;color:#C9C5BE;min-height:20px"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2 class="section display">How it works</h2>
+    <div class="steps">
+      <div><span class="num">01</span><h3>See who you're becoming</h3><p>Share your goals and the moments you're training for. Meet the you who got there.</p></div>
+      <div><span class="num">02</span><h3>Get your plan</h3><p>Made for your gear and your schedule. It grows as you do.</p></div>
+      <div><span class="num">03</span><h3>Train together</h3><p>Your Ideal You is with you every rep, every set, every day.</p></div>
+      <div><span class="num">04</span><h3>Earn your reward</h3><p>Finish the workout. Unlock a new scene of the life you're working for.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding-bottom:80px">
+  <h2 class="section display">Why you'll keep showing up</h2>
+  <div class="features">
+    <div class="feature"><h3>Your adventures</h3><p>The beach. The wedding. The finish line. See yourself there after every workout.</p></div>
+    <div class="feature"><h3>Every holiday</h3><p>Halloween, Christmas, Lunar New Year. Your Ideal You dresses for the day.</p></div>
+    <div class="feature"><h3>Every milestone</h3><p>One week. One month. One year. Every win gets celebrated.</p></div>
+    <div class="feature"><h3>See you tomorrow?</h3><p>Every workout ends with a promise to come back. We'll remind you.</p></div>
+    <div class="feature"><h3>Life changes</h3><p>New goal? New trip? Change it anytime.</p></div>
+    <div class="feature"><h3>Just you</h3><p>Only your face, ever. Your photos stay private.</p></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <p class="eyebrow">Why it works</p>
+    <h2 class="section display" style="margin-top:12px">Built on how people actually change</h2>
+    <div class="features" style="margin-top:32px">
+      <div class="feature">
+        <h3>Meeting your future self moves you</h3>
+        <p>In one study, people who felt more connected to their distant future self exercised more in the days that followed. Ideal You puts that future self in front of you every day.</p>
+        <a class="source" href="https://www.ovid.com/journals/jepap/pdf/10.1037/xap0000153~future-self-continuity-is-associated-with-improved-health" target="_blank" rel="noopener">Rutchick et al., 2018</a>
+      </div>
+      <div class="feature">
+        <h3>Seeing it helps you do it</h3>
+        <p>Pairing a clear plan with vivid mental imagery increased physical activity and helped build the habit. You see who you're becoming, and you get a plan for exactly when to show up.</p>
+        <a class="source" href="https://eprints.whiterose.ac.uk/id/eprint/225167/" target="_blank" rel="noopener">Divine &amp; Astill, 2025</a>
+      </div>
+      <div class="feature">
+        <h3>Rewards today keep you going</h3>
+        <p>Research found that rewards you feel right away predict sticking with long-term goals better than distant ones. That's why every workout ends with a new scene, not a someday.</p>
+        <a class="source" href="https://www.chicagobooth.edu/media-relations-and-communications/press-releases/implement-immediate-rewards-as-you-pursue-that-long-term-goal" target="_blank" rel="noopener">Woolley &amp; Fishbach, 2017</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding-top:80px">
+  <div class="lock">
+    <svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FF7A2F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+    <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
+      <h2 class="display" style="margin:0;font-size:clamp(24px,3vw,32px);line-height:1.15">Lock in your price</h2>
+      <p style="margin:0;color:#C9C5BE;font-size:17px;max-width:720px">Ideal You will keep getting better, and the price may go up as it does. Founding members keep the price they joined at, no matter what we add, for as long as they stay subscribed.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding-top:80px;padding-bottom:80px" id="faq">
+  <h2 class="section display">Questions</h2>
+  <div class="faq">
+    <details><summary>When does Ideal You launch?</summary><p>January 2027, on iPhone and Android. Founding members on the waitlist get in first, days before the public.</p></details>
+    <details><summary>What will it cost?</summary><p>Every plan starts with a 7-day free trial, then a monthly or yearly subscription. Founding members get Premium at today's Standard price, locked in for as long as they stay subscribed.</p></details>
+    <details><summary>Will the price go up?</summary><p>It may, as we add new features like nutrition tracking and the members community. Founding members keep the price they joined at, no matter what we add, for as long as they stay subscribed.</p></details>
+    <details><summary>Is my photo private?</summary><p>Yes. Your photo is only used to create your Ideal You. It's stored securely, never shared or sold, and you can delete it anytime with one tap. Only your face is ever used.</p></details>
+    <details><summary>Which phones does it work on?</summary><p>iPhone and Android.</p></details>
+    <details><summary>Do I need a gym?</summary><p>No. Your plan is built around the equipment you have, from a full gym to just your bodyweight.</p></details>
+    <details><summary>I'm a beginner. Is it for me?</summary><p>Yes. Your plan starts where you are and grows with you every week.</p></details>
+    <details><summary>Are the people on this page real?</summary><p>No. They are AI-generated examples to show how it works. Your Ideal You is built from your own photo and goals.</p></details>
+  </div>
+</section>
+
+<section class="wrap" style="padding-bottom:96px">
+  <div class="cta">
+    <div style="flex:999 1 420px;min-width:0;display:flex;flex-direction:column;gap:8px">
+      <h2 class="display" style="margin:0;font-size:clamp(28px,3.5vw,40px);line-height:1.1">Your Ideal You is waiting.</h2>
+      <p style="margin:0;font-size:18px">Join today to lock in founding member pricing and get in first.</p>
+    </div>
+    <a href="#join">Join the waitlist</a>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <span>Ideal You. Forge your Ideal You. Your Ideal You is an AI coach, shaped by your goals.</span>
+  <span>Coming to iPhone and Android, January 2027 · <a href="/privacy.html">Privacy</a></span>
+</footer>
+
+<script>
+(function () {
+  var SUPABASE_URL = 'https://gerrakggguecpzlclpcv.supabase.co';
+  var SUPABASE_KEY = 'sb_publishable_2U1o94otdR5z3VwdHuMvPQ_lhxtxX7a';
+
+  var form = document.getElementById('waitlist-form');
+  var errorEl = document.getElementById('wl-error');
+  var button = document.getElementById('wl-submit');
+  var done = document.getElementById('wl-done');
+
+  function showError(msg) { errorEl.textContent = msg; errorEl.hidden = false; }
+  // Referral code from a friend's link (?ref=abcd1234)
+  var REF = (function () {
+    var m = /[?&]ref=([a-z0-9]{8})\b/.exec(window.location.search);
+    return m ? m[1] : null;
+  })();
+
+  function finish(name, beta, data) {
+    data = data || {};
+    document.getElementById('wl-name').textContent = name;
+    document.getElementById('wl-beta-note').hidden = !beta;
+    var pos = document.getElementById('wl-position');
+    if (data.position) {
+      pos.textContent = (data.existing ? 'Welcome back. ' : '') + "You're #" + data.position + ' on the list.';
+    } else {
+      pos.hidden = true;
+    }
+    var link = window.location.origin + '/?ref=' + (data.code || '');
+    var linkInput = document.getElementById('wl-share-link');
+    var copied = document.getElementById('wl-copied');
+    linkInput.value = link;
+    document.getElementById('wl-copy').addEventListener('click', function () {
+      linkInput.select();
+      var done2 = function () { copied.textContent = 'Link copied. Send it to a friend!'; };
+      if (navigator.clipboard) { navigator.clipboard.writeText(link).then(done2, function () { document.execCommand('copy'); done2(); }); }
+      else { document.execCommand('copy'); done2(); }
+    });
+    var shareBtn = document.getElementById('wl-share');
+    if (navigator.share) {
+      shareBtn.hidden = false;
+      shareBtn.addEventListener('click', function () {
+        navigator.share({ title: 'Ideal You', text: 'Meet the you who already did it. Join me on the Ideal You waitlist:', url: link }).catch(function () {});
+      });
+    }
+    form.hidden = true;
+    done.hidden = false;
+    done.focus();
+  }
+
+  // ============================================================
+  // EXAMPLE TEMPLATES: edit this list to change goals or images.
+  // Each goal needs a key and a label. Each person lists an image
+  // for "before" and for any goal they have. A person without an
+  // image for a goal is skipped for that goal.
+  // ============================================================
+  var GOALS = [
+    { key: 'fit', label: 'Fit' },
+    { key: 'athletic', label: 'Athletic' }
+  ];
+  var EXAMPLES = [
+    { before: 'examples/p1-before.jpg', fit: 'examples/p1-fit.jpg', athletic: 'examples/p1-athletic.jpg' },
+    { before: 'examples/p2-before.jpg', fit: 'examples/p2-fit.jpg', athletic: 'examples/p2-athletic.jpg' },
+    { before: 'examples/p3-before.jpg', fit: 'examples/p3-fit.jpg', athletic: 'examples/p3-athletic.jpg' },
+    { before: 'examples/p4-before.jpg', fit: 'examples/p4-fit.jpg', athletic: 'examples/p4-athletic.jpg' },
+    { before: 'examples/p5-before.jpg', fit: 'examples/p5-fit.jpg' },
+    { before: 'examples/p6-before.jpg', fit: 'examples/p6-fit.jpg', athletic: 'examples/p6-athletic.jpg' }
+  ];
+
+  (function examples() {
+    var goal = GOALS[0].key, idx = 0, timer = null;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var beforeImg = document.getElementById('pair-before');
+    var afterImg = document.getElementById('pair-after');
+    var toggle = document.getElementById('goal-toggle');
+    var dotsEl = document.getElementById('pair-dots');
+    var goalName = document.getElementById('pair-goal-name');
+
+    function people() { return EXAMPLES.filter(function (p) { return p.before && p[goal]; }); }
+    function labelFor(k) { for (var i = 0; i < GOALS.length; i++) if (GOALS[i].key === k) return GOALS[i].label; return k; }
+
+    function swap(img, src, alt) {
+      if (img.getAttribute('src') === src) return;
+      if (reduce || !img.getAttribute('src')) { img.src = src; img.alt = alt; return; }
+      img.classList.add('fading');
+      setTimeout(function () { img.src = src; img.alt = alt; img.classList.remove('fading'); }, 250);
+    }
+
+    function render() {
+      var list = people();
+      if (!list.length) return;
+      idx = (idx + list.length) % list.length;
+      var p = list[idx];
+      swap(beforeImg, p.before, 'AI-generated example person ' + (idx + 1) + ', before');
+      swap(afterImg, p[goal], 'The same example person as their ' + labelFor(goal) + ' Ideal You');
+      goalName.textContent = labelFor(goal);
+      dotsEl.innerHTML = '';
+      list.forEach(function (_, i) {
+        var d = document.createElement('button');
+        d.type = 'button'; d.className = 'dot';
+        d.setAttribute('aria-label', 'Example ' + (i + 1));
+        if (i === idx) d.setAttribute('aria-current', 'true');
+        d.addEventListener('click', function () { idx = i; render(); restart(); });
+        dotsEl.appendChild(d);
+      });
+      list.forEach(function (q) { new Image().src = q[goal]; new Image().src = q.before; });
+    }
+
+    GOALS.forEach(function (g, i) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'goal-btn'; b.textContent = g.label;
+      b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false');
+      b.addEventListener('click', function () {
+        goal = g.key; idx = 0;
+        Array.prototype.forEach.call(toggle.children, function (c) { c.setAttribute('aria-pressed', c === b ? 'true' : 'false'); });
+        render(); restart();
+      });
+      toggle.appendChild(b);
+    });
+
+    document.getElementById('pair-prev').addEventListener('click', function () { idx--; render(); restart(); });
+    document.getElementById('pair-next').addEventListener('click', function () { idx++; render(); restart(); });
+
+    function restart() {
+      if (timer) clearInterval(timer);
+      if (!reduce) timer = setInterval(function () { idx++; render(); }, 4500);
+    }
+    var fig = document.getElementById('pair');
+    fig.addEventListener('mouseenter', function () { if (timer) clearInterval(timer); });
+    fig.addEventListener('mouseleave', restart);
+
+    render(); restart();
+  })();
+
+  // Meet your Ideal You
+  var picks = { goal: null, when: null };
+  var whenText = { spring: "It's spring", summer: "It's summer", fall: "It's fall", year: "It's a year from today" };
+  var whenShort = { spring: 'this spring', summer: 'this summer', fall: 'this fall', year: 'within a year' };
+  var goalShort = { beach: 'Beach trip', wedding: 'My wedding', stronger: 'Getting stronger', race: 'Race day' };
+  var customWrap = document.getElementById('custom-wrap');
+  var customInput = document.getElementById('custom-goal');
+  var customWhenWrap = document.getElementById('custom-when-wrap');
+  var customWhenInput = document.getElementById('custom-when');
+  function whenFromText(t) {
+    t = t.replace(/^(by|in|on|at)\s+/i, '');
+    return "It's " + t;
+  }
+  var meetError = document.getElementById('meet-error');
+  var reveal = document.getElementById('meet-reveal');
+
+  Array.prototype.forEach.call(document.querySelectorAll('.chips'), function (group) {
+    var key = group.getAttribute('data-group');
+    group.addEventListener('click', function (e) {
+      var btn = e.target.closest('.pick');
+      if (!btn) return;
+      Array.prototype.forEach.call(group.querySelectorAll('.pick'), function (b) {
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      picks[key] = btn.getAttribute('data-value');
+      if (key === 'goal') {
+        customWrap.hidden = picks.goal !== 'custom';
+        if (picks.goal === 'custom') customInput.focus();
+      }
+      if (key === 'when') {
+        customWhenWrap.hidden = picks.when !== 'custom';
+        if (picks.when === 'custom') customWhenInput.focus();
+      }
+      meetError.hidden = true;
+    });
+  });
+
+  function messageFor(goal, when, custom, customWhen) {
+    var w = when === 'custom' ? whenFromText(customWhen) : whenText[when];
+    if (goal === 'beach') return w + ". I'm standing on that beach, stronger than I've ever felt. I remember today, the day you started. Let's go get me.";
+    if (goal === 'wedding') return w + ". I'm walking into that wedding feeling strong and proud. I remember today, the day you decided. Let's go get me.";
+    if (goal === 'stronger') return w + ". I'm lifting weights that used to scare you. It all started today, with one workout. Let's go get me.";
+    if (goal === 'race') return w + ". I'm crossing that finish line, lungs burning, smiling. I remember today, the day you started. Let's go get me.";
+    return w + '. ' + custom + '? Done. I remember today, the day you started. Let\'s go get me.';
+  }
+
+  document.getElementById('meet-go').addEventListener('click', function () {
+    var custom = customInput.value.trim();
+    var customWhen = customWhenInput.value.trim();
+    if (!picks.goal || !picks.when) {
+      meetError.textContent = 'Pick what you are training for and when.';
+      meetError.hidden = false; return;
+    }
+    if (picks.goal === 'custom' && !custom) { meetError.textContent = 'Tell us your goal first.'; meetError.hidden = false; return; }
+    if (picks.when === 'custom' && !customWhen) { meetError.textContent = 'Tell us when it is.'; meetError.hidden = false; return; }
+    document.getElementById('meet-message').textContent = '"' + messageFor(picks.goal, picks.when, custom, customWhen) + '"';
+    reveal.hidden = false;
+    reveal.focus();
+    var goalText = (picks.goal === 'custom' ? custom : goalShort[picks.goal]) + ', ' + (picks.when === 'custom' ? customWhen : whenShort[picks.when]);
+    form.goal.value = goalText.slice(0, 280);
+  });
+
+  // Shareable message card (1080x1920, sized for Stories)
+  function wrapLines(ctx, text, maxW) {
+    var words = text.split(' '), lines = [], line = '';
+    words.forEach(function (w) {
+      var test = line ? line + ' ' + w : w;
+      if (ctx.measureText(test).width > maxW && line) { lines.push(line); line = w; } else { line = test; }
+    });
+    if (line) lines.push(line);
+    return lines;
+  }
+  function drawCard(message) {
+    var c = document.createElement('canvas'); c.width = 1080; c.height = 1920;
+    var ctx = c.getContext('2d');
+    ctx.fillStyle = '#111213'; ctx.fillRect(0, 0, 1080, 1920);
+    var g = ctx.createRadialGradient(860, 260, 40, 860, 260, 900);
+    g.addColorStop(0, 'rgba(255,122,47,0.38)'); g.addColorStop(1, 'rgba(255,122,47,0)');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, 1080, 1920);
+    ctx.fillStyle = '#F4F1EC'; ctx.font = '700 48px "Space Grotesk", sans-serif';
+    ctx.fillText('Ideal You', 96, 170);
+    ctx.fillStyle = '#FF8A45'; ctx.font = '600 34px Inter, sans-serif';
+    ctx.fillText('A MESSAGE FROM MY IDEAL YOU', 96, 420);
+    var size = message.length > 170 ? 66 : 76;
+    ctx.fillStyle = '#F4F1EC'; ctx.font = '700 ' + size + 'px "Space Grotesk", sans-serif';
+    var lines = wrapLines(ctx, message, 888), y = 540;
+    lines.forEach(function (l) { ctx.fillText(l, 96, y); y += size * 1.22; });
+    ctx.fillStyle = '#FF7A2F'; ctx.fillRect(96, 1640, 120, 8);
+    ctx.fillStyle = '#F4F1EC'; ctx.font = '600 44px Inter, sans-serif';
+    ctx.fillText('Meet yours at ' + window.location.host, 96, 1730);
+    ctx.fillStyle = '#A9A6A0'; ctx.font = '400 34px Inter, sans-serif';
+    ctx.fillText('Forge your Ideal You. January 2027.', 96, 1795);
+    return c;
+  }
+  document.getElementById('card-share').addEventListener('click', function () {
+    var status = document.getElementById('card-status');
+    var msg = document.getElementById('meet-message').textContent;
+    var ready = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+    ready.then(function () {
+      drawCard(msg).toBlob(function (blob) {
+        if (!blob) { status.textContent = 'Could not create the image. Please try again.'; return; }
+        var file = new File([blob], 'my-ideal-you.png', { type: 'image/png' });
+        var share = { files: [file], title: 'My Ideal You', text: 'Meet yours: ' + window.location.origin };
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+          navigator.share(share).catch(function () {});
+        } else {
+          var a = document.createElement('a');
+          a.href = URL.createObjectURL(blob); a.download = 'my-ideal-you.png';
+          document.body.appendChild(a); a.click(); a.remove();
+          status.textContent = 'Image saved. Post it to your story and tag a friend.';
+        }
+      }, 'image/png');
+    });
+  });
+
+  // ============================================================
+  // LIVE MEMBER COUNT: set SHOW_MEMBER_COUNT to true to turn it on.
+  // It only appears once the list reaches MIN_MEMBERS_TO_SHOW.
+  // ============================================================
+  var SHOW_MEMBER_COUNT = false;
+  var MIN_MEMBERS_TO_SHOW = 300;
+  if (SHOW_MEMBER_COUNT) {
+    fetch(SUPABASE_URL + '/rest/v1/rpc/waitlist_count', {
+      method: 'POST', headers: { 'apikey': SUPABASE_KEY, 'Content-Type': 'application/json' }, body: '{}'
+    }).then(function (r) { return r.ok ? r.json() : null; }).then(function (n) {
+      if (typeof n === 'number' && n >= MIN_MEMBERS_TO_SHOW) {
+        var el = document.getElementById('member-count');
+        el.textContent = 'Join ' + n.toLocaleString() + ' founding members';
+        el.hidden = false;
+      }
+    }).catch(function () {});
+  }
+
+  document.getElementById('meet-save').addEventListener('click', function () {
+    setTimeout(function () { form.first_name.focus(); }, 400);
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    errorEl.hidden = true;
+
+    if (form.website.value) { return; } // bot trap
+
+    var first = form.first_name.value.trim();
+    var email = form.email.value.trim();
+    var goal = form.goal.value.trim();
+    var beta = form.beta.checked;
+
+    if (!first || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      showError('Please add your first name and a valid email.');
+      return;
+    }
+
+    button.disabled = true;
+    button.textContent = 'Joining...';
+
+    fetch(SUPABASE_URL + '/rest/v1/rpc/join_waitlist', {
+      method: 'POST',
+      headers: { 'apikey': SUPABASE_KEY, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ p_first_name: first, p_email: email, p_goal: goal || null, p_beta: beta, p_ref: REF })
+    }).then(function (res) {
+      if (!res.ok) { showError('Something went wrong. Please try again in a moment.'); return; }
+      return res.json().then(function (data) { finish(first, beta, data); });
+    }).catch(function () {
+      showError('Could not connect. Check your internet and try again.');
+    }).finally(function () {
+      button.disabled = false;
+      button.textContent = 'Join the waitlist';
+    });
+  });
+})();
+</script>
+</body>
+</html>
